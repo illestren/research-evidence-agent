@@ -1,0 +1,8 @@
+{
+  "title": "Fictional Student Learning Research Seed Fund",
+  "requirements": [
+    { "id": "R1", "text": "Describe the research evidence connecting peer mentoring and engagement." },
+    { "id": "R2", "text": "Discuss measurement limitations and potential selection bias." },
+    { "id": "R3", "text": "Provide verified investigator eligibility and an approved budget." }
+  ]
+}

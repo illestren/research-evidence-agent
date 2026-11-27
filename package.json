@@ -1,0 +1,29 @@
+{
+  "name": "research-evidence-agent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Citation-preserving research synthesis, reproducible CSV analysis, and evidence-grounded grant support.",
+  "engines": { "node": ">=24" },
+  "packageManager": "pnpm@10.26.1",
+  "scripts": {
+    "dev": "tsx src/server.ts",
+    "cli": "tsx src/cli.ts",
+    "demo": "tsx src/cli.ts demo",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts",
+    "check": "pnpm typecheck && pnpm test"
+  },
+  "dependencies": {
+    "csv-parse": "^6.1.0",
+    "express": "^5.3.0",
+    "openai": "^6.49.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.9.12",
+    "tsx": "^4.23.15",
+    "typescript": "~5.9.3"
+  }
+}

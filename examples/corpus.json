@@ -1,0 +1,23 @@
+[
+  {
+    "id": "SYNTH-TRIAL",
+    "title": "Fictional pilot: peer mentoring and engagement",
+    "year": 2025,
+    "studyType": "trial",
+    "text": "FICTIONAL DEMONSTRATION DOCUMENT. This is not a published paper and has no DOI.\nA synthetic pilot assigned 40 fictional students to peer mentoring or a comparison condition. Peer mentoring participants reported higher engagement scores at the end of the pilot. The synthetic pilot used a small convenience sample and self-reported engagement, so the findings do not establish effectiveness in other populations. No statistical significance estimate was provided. The authors recommend an independently preregistered replication with validated measures."
+  },
+  {
+    "id": "SYNTH-OBS",
+    "title": "Fictional observational study: participation and engagement",
+    "year": 2024,
+    "studyType": "observational",
+    "text": "FICTIONAL DEMONSTRATION DOCUMENT. This is not a published paper and has no DOI.\nAn invented observational cohort recorded mentoring participation and student engagement. Students who chose peer mentoring also had higher baseline engagement. The observed engagement difference cannot establish a causal mentoring effect because selection bias and baseline differences were not controlled. Follow-up engagement measurements were missing for several invented participants. Researchers should distinguish association from intervention effects."
+  },
+  {
+    "id": "SYNTH-NULL",
+    "title": "Fictional replication: no clear mentoring difference",
+    "year": 2026,
+    "studyType": "trial",
+    "text": "FICTIONAL DEMONSTRATION DOCUMENT. This is not a published paper and has no DOI.\nA second invented peer mentoring pilot did not observe a clear difference in student engagement between groups. The mentoring intervention differed in delivery frequency from the first fictional pilot. Imprecise measurement and short follow-up limited interpretation of engagement outcomes. The investigators did not conclude that mentoring was ineffective; the available engagement evidence remained uncertain and context dependent."
+  }
+]
